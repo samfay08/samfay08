@@ -10,7 +10,7 @@ Full-stack online shop with a Vue.js client and a Java REST API (Jooby, JDBI, H2
 **[Warehouse Robots GA](https://github.com/samfay08/warehouse-robots-ga)**
 Agents for a two-robot package delivery game, ending with one whose behaviour is evolved by a genetic algorithm I wrote from scratch in Python. Includes a hand-coded strategy agent that predicts collisions and avoids contested packages.
 
-**Web application security audit**
+**[Web application security audit](https://github.com/samfay08/web-application-security-audit)**
 Black-box and white-box audit of a Java web shop. I found 19 vulnerabilities across four severity levels, including SQL injection, XSS, session fixation, and default admin credentials, mapped each to its CWE entry, and wrote up fixes.
 
 These started as university coursework, so the repos are private. I'm happy to share access, just ask.
